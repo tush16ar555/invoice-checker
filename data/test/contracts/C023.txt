@@ -1,0 +1,50 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Maple Mobility GmbH (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in messages.
+
+2. Service levels
+The Provider targets 99.5% availability. If it is missed, the Customer may claim a service credit of 5% of that month's charges by separate credit note.
+
+3. Termination
+Either party may end this Agreement on 60 days' written notice.
+
+4. Late payment
+Overdue amounts bear interest at 1.5% per month.
+
+5. Liability
+Each party's total liability is limited to £50,000.
+
+6. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 24 months. On renewal the Provider may raise rates by up to 8%.
+
+7. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+8. Payment
+Invoices are due within 15 days. An early settlement rebate of 2% is credited separately if payment arrives within 7 days; it does not change the invoice.
+
+9. Fees
+In consideration of the Services, messages consumed during a calendar month are chargeable thus:
+  - first 25,000 messages: £15.00 per 1,000 messages
+  - next 75,000 messages: £10.50 per 1,000 messages
+  - all further messages: £6.30 per 1,000 messages
+Usage is priced progressively, band by band, in the manner of income tax.
+
+10. Minimum commitment
+A minimum monthly commitment of £170.00 applies. It is compared with the charges for the month after any discount.
+
+AMENDMENT NO. 1
+
+A1. Effective date
+This Amendment takes effect on 1 August 2026. Usage before that date is charged on the original terms.
+
+A2. Revised rates
+The rates in clause 9 are replaced by:
+  £12.75 per 1,000 messages up to and including 25,000 messages; £8.92 per 1,000 messages from there up to 100,000; £5.35 per 1,000 messages beyond 100,000.
+The method of applying the bands does not change.
+
+A3. Other terms
+All other terms of the Agreement stay in force.

@@ -1,0 +1,866 @@
+{
+ "INV-001-07": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "522.28",
+  "explanation": "The invoice for customer C001 for July 2026 is correct. The billed amount of 522.28 EUR matches the expected amount based on the contract terms for 62,471 metered units.",
+  "invoice_id": "INV-001-07",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-002-09": {
+  "cause": "discount_missed",
+  "clause_id": "9",
+  "expected_total": "254.86",
+  "explanation": "The contract states that customers receive a 15% discount on usage charges each month. The invoice was billed at \u20b9299.83, but it should have been \u20b9254.86 after applying the discount. The discount was missed in the billing calculation.",
+  "invoice_id": "INV-002-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-003-07": {
+  "cause": "duplicate_usage",
+  "clause_id": "6",
+  "expected_total": "159.80",
+  "explanation": "The contract states that each usage event is charged only once, even if it is recorded more than once. The invoice billed 170.93 EUR, but the correct amount should have been 159.80 EUR because the same usage events were counted twice.",
+  "invoice_id": "INV-003-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-003-08": {
+  "cause": "minimum_not_applied",
+  "clause_id": "8",
+  "expected_total": "150.00",
+  "explanation": "The contract states that if the charges for a calendar month come to less than \u20ac150.00, the customer shall pay \u20ac150.00 for that month. The invoice was billed at \u20ac79.79, but should have been billed at \u20ac150.00 because the minimum charge was not applied.",
+  "invoice_id": "INV-003-08",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-004-07": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "2",
+  "expected_total": "140.00",
+  "explanation": "The contract states that each unit should be charged at the rate that applies to its usage band, with lower rates for higher usage. However, every unit was charged at the first band's rate of \u00a30.0100 per unit, resulting in an overcharge of \u00a33.74. The correct total should have been \u00a3140.00.",
+  "invoice_id": "INV-004-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-004-08": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "140.00",
+  "explanation": "The invoice for customer C004 for August 2026 is correct. The billed amount of \u00a3140.00 matches the expected amount based on the contract terms for 3974 metered units.",
+  "invoice_id": "INV-004-08",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-006-07": {
+  "cause": "discount_missed",
+  "clause_id": "10",
+  "expected_total": "797.81",
+  "explanation": "The contract states that the customer should be invoiced at 95% of the usage charges, which is a 5% discount. The invoice was calculated without applying this discount, resulting in a bill that is \u00a341.99 too high. The correct total should have been \u00a3797.81.",
+  "invoice_id": "INV-006-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-006-08": {
+  "cause": "duplicate_usage",
+  "clause_id": "8",
+  "expected_total": "797.86",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed the same usage events twice, resulting in an overcharge of \u00a396.12. The correct total should have been \u00a3797.86.",
+  "invoice_id": "INV-006-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-006-09": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "5",
+  "expected_total": "455.76",
+  "explanation": "The contract states that usage charges are calculated in bands, with different rates for different volumes. Once monthly volume reaches a band, that band's rate applies to all units in the month, including the first. However, the invoice was overbilled because every unit was charged at the first band's rate instead of applying the correct rates for each band. The customer was billed \u00a3569.70 but should have been billed \u00a3455.76.",
+  "invoice_id": "INV-006-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-007-08": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "280.00",
+  "explanation": "The invoice for customer C007 for August 2026 is correct. The billed amount of \u00a3280.00 matches the expected amount based on the contract terms.",
+  "invoice_id": "INV-007-08",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-007-09": {
+  "cause": "duplicate_usage",
+  "clause_id": "4",
+  "expected_total": "730.08",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed the same usage events twice, resulting in an overcharge of \u00a346.93. The correct total should have been \u00a3730.08.",
+  "invoice_id": "INV-007-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-008-07": {
+  "cause": "minimum_not_applied",
+  "clause_id": "5",
+  "expected_total": "1350.00",
+  "explanation": "The contract requires that the monthly invoice must be at least \u20b91,350.00, even if the calculated charges are lower. The invoice was billed at \u20b91,151.73, which failed to meet this minimum. The correct amount should have been \u20b91,350.00.",
+  "invoice_id": "INV-008-07",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-008-09": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "1350.00",
+  "explanation": "The invoice is correct. The billed amount of 1350.00 matches the expected amount based on the contract terms. Although an amendment exists, no pricing change was applied, but the current terms result in the correct billing.",
+  "invoice_id": "INV-008-09",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-009-07": {
+  "cause": "minimum_not_applied",
+  "clause_id": "5",
+  "expected_total": "80.00",
+  "explanation": "The contract states that if the charges for a calendar month come to less than \u00a380.00, the customer shall pay \u00a380.00 for that month. The invoice was billed at \u00a336.77, but should have been billed at \u00a380.00 because the monthly minimum charge was not applied.",
+  "invoice_id": "INV-009-07",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-010-07": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "9",
+  "expected_total": "1319.76",
+  "explanation": "The contract states that messages are charged progressively, with the first 50,000 messages at \u20b912.00 per 1,000 and all subsequent messages at \u20b99.60 per 1,000. The invoice incorrectly charged all 124,975 messages at the higher first-band rate of \u20b912.00 per 1,000, resulting in a bill of \u20b91,499.70 instead of the correct amount of \u20b91,319.76.",
+  "invoice_id": "INV-010-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-010-08": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "9",
+  "expected_total": "887.78",
+  "explanation": "The contract states that messages are charged progressively, with the first 50,000 messages billed at \u20b912.00 per 1,000 and all subsequent messages at \u20b99.60 per 1,000. However, the invoice charged all 79,977 messages at the higher first-band rate of \u20b912.00 per 1,000, resulting in an overcharge of \u20b971.94. The correct total should have been \u20b9887.78.",
+  "invoice_id": "INV-010-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-010-09": {
+  "cause": "minimum_not_applied",
+  "clause_id": "3",
+  "expected_total": "810.00",
+  "explanation": "The contract states that a minimum monthly commitment of \u20b9810.00 applies, which should be charged even if the usage-based charges are lower. The invoice only billed \u20b9239.64 for the month, but it should have been billed at least \u20b9810.00 to meet the minimum commitment requirement.",
+  "invoice_id": "INV-010-09",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-011-08": {
+  "cause": "unknown",
+  "clause_id": "7",
+  "expected_total": "126.56",
+  "explanation": "The invoice was overbilled by 14.06 INR. The customer was charged 140.62 INR but should have been charged 126.56 INR based on the metered usage of 15,980 units. The cause of the error is unknown as it does not match any known mistake pattern.",
+  "invoice_id": "INV-011-08",
+  "rejected": [
+   "clause_id must be one of the clause numbers returned by search_contract, not None."
+  ],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding",
+   "submit_finding"
+  ]
+ },
+ "INV-011-09": {
+  "cause": "discount_missed",
+  "clause_id": "11",
+  "expected_total": "527.84",
+  "explanation": "The contract states that usage charges must be reduced by 12 percent before invoicing. The invoice was billed at 599.82 INR, but it should have been billed at 527.84 INR after applying the 12 percent discount. The 71.98 INR difference represents the amount that should have been discounted.",
+  "invoice_id": "INV-011-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-012-08": {
+  "cause": "minimum_not_applied",
+  "clause_id": "4",
+  "expected_total": "140.00",
+  "explanation": "The contract states that a minimum monthly commitment of \u20b9140.00 applies, which should be charged even if the metered usage generates less. The invoice billed only \u20b979.79 for 7,979 units, but it should have been billed at least \u20b9140.00 to meet the minimum charge requirement.",
+  "invoice_id": "INV-012-08",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-012-09": {
+  "cause": "minimum_not_applied",
+  "clause_id": "4",
+  "expected_total": "140.00",
+  "explanation": "The contract states that a minimum monthly commitment of \u20b9140.00 applies, which is compared with the charges for the month after any discount. The invoice was billed at \u20b979.79, but it should have been billed at \u20b9140.00 because the minimum charge was not applied.",
+  "invoice_id": "INV-012-09",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-013-07": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "380.00",
+  "explanation": "The invoice for customer C013 for July 2026 is correct. The billed amount of $380.00 matches the expected amount based on the contract terms.",
+  "invoice_id": "INV-013-07",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-013-08": {
+  "cause": "discount_missed",
+  "clause_id": "3",
+  "expected_total": "380.00",
+  "explanation": "The contract states that the customer receives a 15% discount on usage charges. The invoice was billed at $399.32, but it should have been $380.00 after applying the discount. The difference of $19.32 was an overcharge because the discount was not applied.",
+  "invoice_id": "INV-013-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-014-09": {
+  "cause": "minimum_not_applied",
+  "clause_id": "11",
+  "expected_total": "70.00",
+  "explanation": "The contract states that the monthly charge must not fall below \u20b970.00. The invoice was billed at \u20b946.12, which is below the minimum. The correct amount should have been \u20b970.00.",
+  "invoice_id": "INV-014-09",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-015-09": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "277.03",
+  "explanation": "The invoice for customer C015 for September 2026 is correct. The billed amount of \u00a3277.03 matches the expected amount based on the contract terms.",
+  "invoice_id": "INV-015-09",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-016-08": {
+  "cause": "minimum_not_applied",
+  "clause_id": "10",
+  "expected_total": "270.00",
+  "explanation": "The contract states that the monthly invoice must be at least \u00a3270.00, even if the calculated charges are lower. The invoice was billed at \u00a3227.69, which is below the minimum, so it should have been billed at \u00a3270.00.",
+  "invoice_id": "INV-016-08",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-016-09": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "2",
+  "expected_total": "1367.85",
+  "explanation": "The contract states that usage charges are calculated in bands: the first 50,000 units at \u00a30.0120, the next 50,000 at \u00a30.0090, and all units above 100,000 at \u00a30.0072. However, every unit was charged at the first band's rate of \u00a30.0120, resulting in an overcharge. The correct total should have been \u00a31367.85, but \u00a32279.75 was billed.",
+  "invoice_id": "INV-016-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-017-08": {
+  "cause": "minimum_not_applied",
+  "clause_id": "2",
+  "expected_total": "680.00",
+  "explanation": "The contract states that the provider must invoice the greater of the actual charges or a monthly minimum of $680.00. The invoice billed $199.44, which is below the minimum, so the correct amount should have been $680.00.",
+  "invoice_id": "INV-017-08",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-018-09": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "950.00",
+  "explanation": "The invoice for customer C018 for September 2026 is correct. The billed amount of 950.00 INR matches the expected amount based on the contract terms and metered usage of 39,979 units.",
+  "invoice_id": "INV-018-09",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-019-07": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "6",
+  "expected_total": "2039.82",
+  "explanation": "The contract states that usage is charged at different rates depending on the band: the first 50,000 units at \u00a30.0120 per unit, and units above 50,000 at \u00a30.0096 per unit. However, the invoice charged every unit at the first band's rate, resulting in an overcharge of \u00a3359.95. The correct total should have been \u00a32039.82.",
+  "invoice_id": "INV-019-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-020-08": {
+  "cause": "amendment_ignored",
+  "clause_id": "A2",
+  "expected_total": "159.60",
+  "explanation": "The contract amendment changed the lowest rate band from \u00a30.0120 to \u00a30.0108 per unit, effective 1 August 2026. The invoice was billed at the old rate of \u00a30.0120, resulting in a charge of \u00a3177.33. The correct charge should have been \u00a3159.60 using the new rate.",
+  "invoice_id": "INV-020-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-020-09": {
+  "cause": "amendment_ignored",
+  "clause_id": "A2",
+  "expected_total": "449.30",
+  "explanation": "The contract amendment changed the lowest rate band from \u00a30.0120 to \u00a30.0108 per unit, effective 1 August 2026. The invoice was billed at the old rate of \u00a30.0120, resulting in a total of \u00a3471.50. The correct total should have been \u00a3449.30 using the new rate.",
+  "invoice_id": "INV-020-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-021-07": {
+  "cause": "duplicate_usage",
+  "clause_id": "9",
+  "expected_total": "190.05",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed $208.81, but the correct amount should have been $190.05 because some usage events were counted multiple times.",
+  "invoice_id": "INV-021-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-021-08": {
+  "cause": "duplicate_usage",
+  "clause_id": "9",
+  "expected_total": "297.24",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed the same usage events twice, resulting in an overcharge of $30.94. The correct total should have been $297.24.",
+  "invoice_id": "INV-021-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-021-09": {
+  "cause": "discount_missed",
+  "clause_id": "10",
+  "expected_total": "380.58",
+  "explanation": "The contract states that usage charges must be reduced by 15 percent before invoicing. The invoice was billed at $447.74, but it should have been $380.58 after applying the discount. The 15 percent discount was missed in the calculation.",
+  "invoice_id": "INV-021-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-022-07": {
+  "cause": "duplicate_usage",
+  "clause_id": "10",
+  "expected_total": "295.52",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed 313.04 GBP, but the correct amount should have been 295.52 GBP because some usage events were counted twice.",
+  "invoice_id": "INV-022-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-022-08": {
+  "cause": "duplicate_usage",
+  "clause_id": "10",
+  "expected_total": "417.53",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed 435.94 GBP, but the correct amount should have been 417.53 GBP because some usage events were counted twice.",
+  "invoice_id": "INV-022-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-022-09": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "5",
+  "expected_total": "280.79",
+  "explanation": "The contract states that different usage bands should be charged at different rates: the first 10,000 units at \u00a30.0200, the next 20,000 at \u00a30.0160, the next 60,000 at \u00a30.0112, and all further units at \u00a30.0067. However, every unit was charged at the first band's rate of \u00a30.0200, resulting in an overcharge of \u00a322.70. The correct total should have been \u00a3280.79.",
+  "invoice_id": "INV-022-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-023-08": {
+  "cause": "amendment_ignored",
+  "clause_id": "A2",
+  "expected_total": "653.02",
+  "explanation": "The customer's contract was amended in August 2026 with new pricing rates. The invoice was calculated using the old rates instead of the new ones from the amendment. The customer was charged \u00a3768.48 but should have been charged \u00a3653.02 based on the revised rates.",
+  "invoice_id": "INV-023-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-023-09": {
+  "cause": "amendment_ignored",
+  "clause_id": "A2",
+  "expected_total": "987.54",
+  "explanation": "The contract amendment effective from 1 August 2026 introduced new pricing rates. The invoice was calculated using the old rates instead of the new ones, resulting in an overcharge. The customer was billed \u00a31162.25 but should have been billed \u00a3987.54 based on the revised rates.",
+  "invoice_id": "INV-023-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-024-08": {
+  "cause": "unknown",
+  "clause_id": "4",
+  "expected_total": "248.45",
+  "explanation": "The contract requires that the invoice amount be at least \u20b9110.00, but the billed amount of \u20b9315.05 was calculated incorrectly. The correct amount should have been \u20b9248.45 after applying the discount and ensuring the minimum commitment was met.",
+  "invoice_id": "INV-024-08",
+  "rejected": [
+   "cause must be unknown, as check_invoice returned."
+  ],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "search_contract",
+   "search_contract",
+   "submit_finding",
+   "submit_finding"
+  ]
+ },
+ "INV-024-09": {
+  "cause": "unknown",
+  "clause_id": "10",
+  "expected_total": "388.36",
+  "explanation": "The invoice was overbilled by 103.49 INR. The contract specifies a 7.5% discount on usage charges and a minimum commitment of 110.00 INR, but the billing system did not apply these rules correctly. The customer was charged 491.85 INR but should have been charged 388.36 INR.",
+  "invoice_id": "INV-024-09",
+  "rejected": [
+   "clause_id must be one of the clause numbers returned by search_contract, not None."
+  ],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding",
+   "submit_finding"
+  ]
+ },
+ "INV-025-07": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "7",
+  "expected_total": "1537.21",
+  "explanation": "The contract states that usage charges are calculated in bands, with different rates for different usage levels. However, the invoice charged every unit at the first band's rate instead of applying the correct rates for each band. The customer was billed \u00a31874.58 but should have been billed \u00a31537.21.",
+  "invoice_id": "INV-025-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-026-08": {
+  "cause": "duplicate_usage",
+  "clause_id": "6",
+  "expected_total": "191.47",
+  "explanation": "The contract states that each usage event is charged only once, even if it is recorded more than once. The invoice billed 206.52 INR, but the correct amount should have been 191.47 INR because the same usage events were counted twice.",
+  "invoice_id": "INV-026-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-027-07": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "5",
+  "expected_total": "299.65",
+  "explanation": "The contract states that audio minutes are charged at different rates depending on the band: the first 10,000 minutes at \u20ac0.0150 per unit and all further minutes at \u20ac0.0120 per unit. However, the invoice charged every unit at the first band's rate, resulting in an overcharge of \u20ac74.92. The correct total should have been \u20ac299.65.",
+  "invoice_id": "INV-027-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-027-09": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "5",
+  "expected_total": "479.63",
+  "explanation": "The contract states that audio minutes are charged at different rates depending on the band: the first 10,000 minutes at \u20ac0.0150 per unit and all further minutes at \u20ac0.0120 per unit. However, the invoice charged every unit at the first band's rate, resulting in an overcharge of \u20ac119.91. The correct total should have been \u20ac479.63.",
+  "invoice_id": "INV-027-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-028-07": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "575.67",
+  "explanation": "The invoice for customer C028 for July 2026 is correct. The billed amount of $575.67 matches the expected amount based on the contract terms. Although there is a warning that an amendment exists but was not applied, the current invoice is accurate according to the contract.",
+  "invoice_id": "INV-028-07",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-028-08": {
+  "cause": "minimum_not_applied",
+  "clause_id": "10",
+  "expected_total": "270.00",
+  "explanation": "The contract states that if the charges for a calendar month come to less than $270.00, the customer shall pay $270.00 for that month. The invoice was billed at $239.35, but it should have been billed at $270.00 because the minimum charge was not applied.",
+  "invoice_id": "INV-028-08",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-029-08": {
+  "cause": "duplicate_usage",
+  "clause_id": "4",
+  "expected_total": "262.01",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed \u00a3278.64, but the correct amount should have been \u00a3262.01 because the same usage events were counted twice.",
+  "invoice_id": "INV-029-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-029-09": {
+  "cause": "minimum_not_applied",
+  "clause_id": "9",
+  "expected_total": "70.00",
+  "explanation": "The contract states that a minimum monthly commitment of \u00a370.00 applies, which is compared with the charges for the month after any discount. The invoice was billed at \u00a356.63, but should have been billed at \u00a370.00 because the minimum charge was not applied.",
+  "invoice_id": "INV-029-09",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-030-07": {
+  "cause": "duplicate_usage",
+  "clause_id": "7",
+  "expected_total": "149.83",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed the customer for the same usage events twice, resulting in an overcharge of \u00a311.28. The correct total should have been \u00a3149.83.",
+  "invoice_id": "INV-030-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-031-08": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "199.48",
+  "explanation": "The invoice for customer C031 for August 2026 is correct. The billed amount of $199.48 matches the expected amount based on the contract terms for 9,974 metered units.",
+  "invoice_id": "INV-031-08",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-032-09": {
+  "cause": "duplicate_usage",
+  "clause_id": "10",
+  "expected_total": "283.84",
+  "explanation": "The contract states that each event is charged only once, even if it is recorded more than once. The invoice billed the same usage event twice, resulting in an overcharge of \u20ac18.00. The correct amount should have been \u20ac283.84.",
+  "invoice_id": "INV-032-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-033-07": {
+  "cause": "discount_missed",
+  "clause_id": "2",
+  "expected_total": "281.09",
+  "explanation": "The contract states that the customer should be invoiced at 88% of the usage charges, which is a 12% discount. The invoice was calculated without applying this discount, resulting in a higher bill. The correct amount should have been \u00a3281.09, but the customer was billed \u00a3319.42.",
+  "invoice_id": "INV-033-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-033-08": {
+  "cause": "discount_missed",
+  "clause_id": "2",
+  "expected_total": "281.12",
+  "explanation": "The contract states that the customer should be invoiced at 88% of the usage charges, which is a 12% discount. The invoice was calculated without applying this discount, resulting in a higher bill. The correct amount should have been \u00a3281.12, but the customer was billed \u00a3319.46.",
+  "invoice_id": "INV-033-08",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-033-09": {
+  "cause": "discount_missed",
+  "clause_id": "2",
+  "expected_total": "281.09",
+  "explanation": "The contract states that the customer should be invoiced at 88% of the usage charges, which is a 12% discount. The invoice was calculated without applying this discount, resulting in an overcharge of \u00a338.33. The correct total should have been \u00a3281.09 after applying the discount to the \u00a3319.42 billed amount.",
+  "invoice_id": "INV-033-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-034-08": {
+  "error": "The answer was cut off at the token limit"
+ },
+ "INV-035-07": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "7",
+  "expected_total": "1151.60",
+  "explanation": "The contract states that usage is charged at different rates depending on the band: the first 20,000 units at $0.0240, the next 60,000 units at $0.0144, and any units beyond 80,000 at $0.0115. However, the invoice charged all 79,972 units at the first band's rate of $0.0240, resulting in an overcharge of $767.73. The correct total should have been $1,151.60.",
+  "invoice_id": "INV-035-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-035-08": {
+  "cause": "none",
+  "clause_id": null,
+  "expected_total": "719.60",
+  "explanation": "The invoice for customer C035 for August 2026 is correct. The billed amount of $719.60 matches the expected amount based on the contract terms. There is a warning that the contract has an amendment, but no pricing change was read from it, which may indicate a potential issue with the amendment application, but the current invoice is accurate.",
+  "invoice_id": "INV-035-08",
+  "rejected": [],
+  "status": "correct",
+  "tool_calls": [
+   "check_invoice",
+   "submit_finding"
+  ]
+ },
+ "INV-037-09": {
+  "cause": "first_band_rate_for_all",
+  "clause_id": "3",
+  "expected_total": "1631.64",
+  "explanation": "The contract states that the first 50,000 documents should be charged at \u00a324.00 per 1,000 documents, and all further documents at \u00a314.40 per 1,000 documents. However, the invoice charged every unit at the first band's rate, resulting in an overcharge of \u00a3287.76. The correct total should have been \u00a31631.64.",
+  "invoice_id": "INV-037-09",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-038-08": {
+  "error": "The answer was cut off at the token limit"
+ },
+ "INV-038-09": {
+  "error": "The answer was cut off at the token limit"
+ },
+ "INV-040-07": {
+  "cause": "discount_missed",
+  "clause_id": "7",
+  "expected_total": "246.29",
+  "explanation": "The contract states that the customer receives a 12% discount on usage charges each month. The invoice was billed at $279.87, but it should have been $246.29 after applying the discount. The discount was missed in the billing calculation.",
+  "invoice_id": "INV-040-07",
+  "rejected": [],
+  "status": "overbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ },
+ "INV-040-09": {
+  "cause": "minimum_not_applied",
+  "clause_id": "2",
+  "expected_total": "140.00",
+  "explanation": "The contract states that if the charges for a calendar month, after any discount, come to less than $140.00, the Customer shall pay $140.00 for that month. The invoice was billed at $112.73, which is below the minimum charge, so the customer should have been billed $140.00.",
+  "invoice_id": "INV-040-09",
+  "rejected": [],
+  "status": "underbilled",
+  "tool_calls": [
+   "check_invoice",
+   "search_contract",
+   "submit_finding"
+  ]
+ }
+}

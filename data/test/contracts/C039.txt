@@ -1,0 +1,51 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Juniper Foods GmbH (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in minutes of audio.
+
+2. Minimum commitment
+The Provider will invoice the greater of (a) the month's charges net of discount and (b) £560.00.
+
+3. Fees
+Usage charges are calculated monthly on the number of minutes of audio, as follows:
+  - first 50,000 minutes of audio: £15.00 per 1,000 minutes of audio
+  - next 50,000 minutes of audio: £10.50 per 1,000 minutes of audio
+  - all further minutes of audio: £8.40 per 1,000 minutes of audio
+Each rate applies only to the units that fall inside its band.
+
+4. Discount
+Usage charges are to be reduced by 12 per cent before invoicing.
+
+5. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 24 months. On renewal the Provider may raise rates by up to 8%.
+
+6. Late payment
+Overdue amounts bear interest at 1.5% per month.
+
+7. Payment
+Invoices are due within 60 days. An early settlement rebate of 2% is credited separately if payment arrives within 7 days; it does not change the invoice.
+
+8. Service levels
+The Provider targets 99.5% availability. If it is missed, the Customer may claim a service credit of 5% of that month's charges by separate credit note.
+
+9. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+10. Liability
+Each party's total liability is limited to £50,000.
+
+11. Termination
+Either party may end this Agreement on 90 days' written notice.
+
+AMENDMENT NO. 1
+
+A1. Effective date
+This Amendment takes effect on 1 September 2026. Usage before that date is charged on the original terms.
+
+A2. Minimum commitment
+A minimum monthly commitment of £780.00 applies. It is compared with the charges for the month after any discount. This replaces any earlier minimum.
+
+A3. Other terms
+All other terms of the Agreement stay in force.

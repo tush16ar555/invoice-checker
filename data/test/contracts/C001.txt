@@ -1,0 +1,52 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Zephyr Learning GmbH (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in messages.
+
+2. Liability
+Each party's total liability is limited to €100,000.
+
+3. Discount
+The Customer shall be invoiced 95% of the usage charges calculated under the fees clause, being a reduction of 5%.
+
+4. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+5. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 12 months. On renewal the Provider may raise rates by up to 8%.
+
+6. Minimum commitment
+The Provider will invoice the greater of (a) the month's charges net of discount and (b) €110.00.
+
+7. Late payment
+Overdue amounts bear interest at 2% per month.
+
+8. Service levels
+The Provider targets 99.9% availability. If it is missed, the Customer may claim a service credit of 10% of that month's charges by separate credit note.
+
+9. Fees
+Usage charges are calculated monthly on the number of messages, as follows:
+  | From | To | Rate |
+  |---|---|---|
+  | 1 | 25,000 | €0.0100 per unit |
+  | 25,001 | no limit | €0.0080 per unit |
+Usage is priced progressively, band by band, in the manner of income tax.
+
+10. Payment
+Invoices are due within 15 days. 
+
+11. Termination
+Either party may end this Agreement on 90 days' written notice.
+
+AMENDMENT NO. 1
+
+A1. Effective date
+This Amendment takes effect on 1 September 2026. Usage before that date is charged on the original terms.
+
+A2. Discount
+A discount of 10% is taken off all usage charges. This replaces any earlier discount.
+
+A3. Other terms
+All other terms of the Agreement stay in force.

@@ -1,0 +1,48 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Yarrow Retail Pvt. Ltd. (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in messages.
+
+2. Liability
+Each party's total liability is limited to £100,000.
+
+3. Fees
+The Customer shall pay for messages used in each calendar month at these rates:
+  - first 25,000 messages: £0.0150 per unit
+  - next 75,000 messages: £0.0105 per unit
+  - all further messages: £0.0063 per unit
+Each rate applies only to the units that fall inside its band.
+
+4. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+5. Service levels
+The Provider targets 99.5% availability. If it is missed, the Customer may claim a service credit of 5% of that month's charges by separate credit note.
+
+6. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 12 months. On renewal the Provider may raise rates by up to 8%.
+
+7. Termination
+Either party may end this Agreement on 60 days' written notice.
+
+8. Minimum commitment
+In no month shall the amount invoiced, net of discount, fall below £280.00.
+
+9. Late payment
+Overdue amounts bear interest at 2% per month.
+
+10. Payment
+Invoices are due within 60 days. An early settlement rebate of 2% is credited separately if payment arrives within 7 days; it does not change the invoice.
+
+AMENDMENT NO. 1
+
+A1. Effective date
+This Amendment takes effect on 1 September 2026. Usage before that date is charged on the original terms.
+
+A2. Discount
+Usage charges are to be reduced by 5 per cent before invoicing. This replaces any earlier discount.
+
+A3. Other terms
+All other terms of the Agreement stay in force.

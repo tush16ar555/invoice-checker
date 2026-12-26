@@ -1,0 +1,754 @@
+{
+ "contracts": {
+  "C001": {
+   "terms": {
+    "customer_name": "Quartz Analytics Ltd",
+    "currency": "USD",
+    "pricing_model": "graduated",
+    "tiers": [
+     {
+      "up_to": 20000,
+      "price": 0.008,
+      "per_units": 1
+     },
+     {
+      "up_to": 100000,
+      "price": 0.0048,
+      "per_units": 1
+     },
+     {
+      "up_to": null,
+      "price": 0.0036,
+      "per_units": 1
+     }
+    ],
+    "monthly_minimum": 70.0,
+    "discount_percent": 12.0,
+    "pricing_amendment": {
+     "effective_date": "2026-08-01",
+     "tiers": [
+      {
+       "up_to": 20000,
+       "price": 0.0068,
+       "per_units": 1
+      },
+      {
+       "up_to": 100000,
+       "price": 0.0041,
+       "per_units": 1
+      },
+      {
+       "up_to": null,
+       "price": 0.0031,
+       "per_units": 1
+      }
+     ],
+     "monthly_minimum": null,
+     "discount_percent": null
+    }
+   },
+   "clauses": {
+    "services": "1",
+    "term": "2",
+    "liability": "3",
+    "service_levels": "4",
+    "late": "5",
+    "payment": "6",
+    "fees": "7",
+    "termination": "8",
+    "discount": "9",
+    "metering": "10",
+    "minimum": "11",
+    "amendment": "A2"
+   },
+   "unseen_wording": [],
+   "change": "rates"
+  },
+  "C002": {
+   "terms": {
+    "customer_name": "Orchid Analytics Ltd",
+    "currency": "INR",
+    "pricing_model": "graduated",
+    "tiers": [
+     {
+      "up_to": 20000,
+      "price": 10.0,
+      "per_units": 1000
+     },
+     {
+      "up_to": null,
+      "price": 7.5,
+      "per_units": 1000
+     }
+    ],
+    "monthly_minimum": 270.0,
+    "discount_percent": 0.0,
+    "pricing_amendment": {
+     "effective_date": "2026-09-01",
+     "tiers": null,
+     "monthly_minimum": null,
+     "discount_percent": 5.0
+    }
+   },
+   "clauses": {
+    "services": "1",
+    "payment": "2",
+    "minimum": "3",
+    "liability": "4",
+    "metering": "5",
+    "service_levels": "6",
+    "fees": "7",
+    "term": "8",
+    "late": "9",
+    "termination": "10",
+    "amendment": "A2"
+   },
+   "unseen_wording": [],
+   "change": "discount"
+  },
+  "C003": {
+   "terms": {
+    "customer_name": "Riverton Retail Inc.",
+    "currency": "INR",
+    "pricing_model": "graduated",
+    "tiers": [
+     {
+      "up_to": 20000,
+      "price": 15.0,
+      "per_units": 1000
+     },
+     {
+      "up_to": 40000,
+      "price": 10.5,
+      "per_units": 1000
+     },
+     {
+      "up_to": 80000,
+      "price": 7.9,
+      "per_units": 1000
+     },
+     {
+      "up_to": null,
+      "price": 6.3,
+      "per_units": 1000
+     }
+    ],
+    "monthly_minimum": 220.0,
+    "discount_percent": 10.0,
+    "pricing_amendment": {
+     "effective_date": "2026-09-01",
+     "tiers": [
+      {
+       "up_to": 20000,
+       "price": 13.5,
+       "per_units": 1000
+      },
+      {
+       "up_to": 40000,
+       "price": 10.5,
+       "per_units": 1000
+      },
+      {
+       "up_to": 80000,
+       "price": 7.9,
+       "per_units": 1000
+      },
+      {
+       "up_to": null,
+       "price": 6.3,
+       "per_units": 1000
+      }
+     ],
+     "monthly_minimum": null,
+     "discount_percent": null
+    }
+   },
+   "clauses": {
+    "services": "1",
+    "termination": "2",
+    "term": "3",
+    "late": "4",
+    "service_levels": "5",
+    "fees": "6",
+    "payment": "7",
+    "liability": "8",
+    "minimum": "9",
+    "metering": "10",
+    "discount": "11",
+    "amendment": "A2"
+   },
+   "unseen_wording": [],
+   "change": "one_rate"
+  },
+  "C004": {
+   "terms": {
+    "customer_name": "Juniper Travel Pvt. Ltd.",
+    "currency": "INR",
+    "pricing_model": "graduated",
+    "tiers": [
+     {
+      "up_to": 20000,
+      "price": 24.0,
+      "per_units": 1000
+     },
+     {
+      "up_to": null,
+      "price": 18.0,
+      "per_units": 1000
+     }
+    ],
+    "monthly_minimum": 650.0,
+    "discount_percent": 0.0,
+    "pricing_amendment": {
+     "effective_date": "2026-09-01",
+     "tiers": [
+      {
+       "up_to": 20000,
+       "price": 20.4,
+       "per_units": 1000
+      },
+      {
+       "up_to": null,
+       "price": 15.3,
+       "per_units": 1000
+      }
+     ],
+     "monthly_minimum": null,
+     "discount_percent": null
+    }
+   },
+   "clauses": {
+    "services": "1",
+    "service_levels": "2",
+    "payment": "3",
+    "term": "4",
+    "metering": "5",
+    "late": "6",
+    "liability": "7",
+    "fees": "8",
+    "termination": "9",
+    "minimum": "10",
+    "amendment": "A2"
+   },
+   "unseen_wording": [],
+   "change": "rates"
+  },
+  "C005": {
+   "terms": {
+    "customer_name": "Pioneer Health Inc.",
+    "currency": "USD",
+    "pricing_model": "volume",
+    "tiers": [
+     {
+      "up_to": 10000,
+      "price": 0.008,
+      "per_units": 1
+     },
+     {
+      "up_to": 30000,
+      "price": 0.0048,
+      "per_units": 1
+     },
+     {
+      "up_to": 90000,
+      "price": 0.0029,
+      "per_units": 1
+     },
+     {
+      "up_to": null,
+      "price": 0.0017,
+      "per_units": 1
+     }
+    ],
+    "monthly_minimum": 60.0,
+    "discount_percent": 10.0,
+    "pricing_amendment": {
+     "effective_date": "2026-09-01",
+     "tiers": null,
+     "monthly_minimum": 80.0,
+     "discount_percent": null
+    }
+   },
+   "clauses": {
+    "services": "1",
+    "service_levels": "2",
+    "late": "3",
+    "fees": "4",
+    "term": "5",
+    "liability": "6",
+    "minimum": "7",
+    "payment": "8",
+    "metering": "9",
+    "discount": "10",
+    "termination": "11",
+    "amendment": "A2"
+   },
+   "unseen_wording": [],
+   "change": "minimum"
+  },
+  "C006": {
+   "terms": {
+    "customer_name": "Orchid Mobility GmbH",
+    "currency": "INR",
+    "pricing_model": "volume",
+    "tiers": [
+     {
+      "up_to": 20000,
+      "price": 0.01,
+      "per_units": 1
+     },
+     {
+      "up_to": 100000,
+      "price": 0.0075,
+      "per_units": 1
+     },
+     {
+      "up_to": 300000,
+      "price": 0.006,
+      "per_units": 1
+     },
+     {
+      "up_to": null,
+      "price": 0.0048,
+      "per_units": 1
+     }
+    ],
+    "monthly_minimum": 270.0,
+    "discount_percent": 5.0,
+    "pricing_amendment": {
+     "effective_date": "2026-09-01",
+     "tiers": [
+      {
+       "up_to": 20000,
+       "price": 0.0085,
+       "per_units": 1
+      },
+      {
+       "up_to": 100000,
+       "price": 0.0064,
+       "per_units": 1
+      },
+      {
+       "up_to": 300000,
+       "price": 0.0051,
+       "per_units": 1
+      },
+      {
+       "up_to": null,
+       "price": 0.0041,
+       "per_units": 1
+      }
+     ],
+     "monthly_minimum": null,
+     "discount_percent": null
+    }
+   },
+   "clauses": {
+    "services": "1",
+    "term": "2",
+    "liability": "3",
+    "metering": "4",
+    "fees": "5",
+    "termination": "6",
+    "minimum": "7",
+    "discount": "8",
+    "late": "9",
+    "service_levels": "10",
+    "payment": "11",
+    "amendment": "A2"
+   },
+   "unseen_wording": [],
+   "change": "rates"
+  },
+  "C007": {
+   "terms": {
+    "customer_name": "Kestrel Learning Inc.",
+    "currency": "USD",
+    "pricing_model": "volume",
+    "tiers": [
+     {
+      "up_to": 50000,
+      "price": 0.024,
+      "per_units": 1
+     },
+     {
+      "up_to": null,
+      "price": 0.0144,
+      "per_units": 1
+     }
+    ],
+    "monthly_minimum": 540.0,
+    "discount_percent": 7.5,
+    "pricing_amendment": {
+     "effective_date": "2026-08-01",
+     "tiers": [
+      {
+       "up_to": 50000,
+       "price": 0.0216,
+       "per_units": 1
+      },
+      {
+       "up_to": null,
+       "price": 0.0144,
+       "per_units": 1
+      }
+     ],
+     "monthly_minimum": null,
+     "discount_percent": null
+    }
+   },
+   "clauses": {
+    "services": "1",
+    "service_levels": "2",
+    "fees": "3",
+    "term": "4",
+    "termination": "5",
+    "late": "6",
+    "minimum": "7",
+    "discount": "8",
+    "metering": "9",
+    "liability": "10",
+    "payment": "11",
+    "amendment": "A2"
+   },
+   "unseen_wording": [],
+   "change": "one_rate"
+  },
+  "C008": {
+   "terms": {
+    "customer_name": "Alder Energy LLC",
+    "currency": "USD",
+    "pricing_model": "graduated",
+    "tiers": [
+     {
+      "up_to": 10000,
+      "price": 24.0,
+      "per_units": 1000
+     },
+     {
+      "up_to": 50000,
+      "price": 16.8,
+      "per_units": 1000
+     },
+     {
+      "up_to": null,
+      "price": 13.4,
+      "per_units": 1000
+     }
+    ],
+    "monthly_minimum": 320.0,
+    "discount_percent": 10.0,
+    "pricing_amendment": null
+   },
+   "clauses": {
+    "services": "1",
+    "fees": "2",
+    "service_levels": "3",
+    "late": "4",
+    "discount": "5",
+    "metering": "6",
+    "termination": "7",
+    "term": "8",
+    "minimum": "9",
+    "payment": "10",
+    "liability": "11"
+   },
+   "unseen_wording": [],
+   "change": null
+  },
+  "C009": {
+   "terms": {
+    "customer_name": "Willow Robotics GmbH",
+    "currency": "EUR",
+    "pricing_model": "graduated",
+    "tiers": [
+     {
+      "up_to": 25000,
+      "price": 0.012,
+      "per_units": 1
+     },
+     {
+      "up_to": null,
+      "price": 0.0072,
+      "per_units": 1
+     }
+    ],
+    "monthly_minimum": 220.0,
+    "discount_percent": 0.0,
+    "pricing_amendment": {
+     "effective_date": "2026-09-01",
+     "tiers": null,
+     "monthly_minimum": 310.0,
+     "discount_percent": null
+    }
+   },
+   "clauses": {
+    "services": "1",
+    "service_levels": "2",
+    "payment": "3",
+    "term": "4",
+    "minimum": "5",
+    "liability": "6",
+    "fees": "7",
+    "metering": "8",
+    "late": "9",
+    "termination": "10",
+    "amendment": "A2"
+   },
+   "unseen_wording": [],
+   "change": "minimum"
+  },
+  "C010": {
+   "terms": {
+    "customer_name": "Willow Logistics LLC",
+    "currency": "USD",
+    "pricing_model": "graduated",
+    "tiers": [
+     {
+      "up_to": 25000,
+      "price": 8.0,
+      "per_units": 1000
+     },
+     {
+      "up_to": 125000,
+      "price": 6.0,
+      "per_units": 1000
+     },
+     {
+      "up_to": null,
+      "price": 4.5,
+      "per_units": 1000
+     }
+    ],
+    "monthly_minimum": null,
+    "discount_percent": 0.0,
+    "pricing_amendment": null
+   },
+   "clauses": {
+    "services": "1",
+    "termination": "2",
+    "metering": "3",
+    "service_levels": "4",
+    "late": "5",
+    "term": "6",
+    "payment": "7",
+    "liability": "8",
+    "fees": "9"
+   },
+   "unseen_wording": [],
+   "change": null
+  }
+ },
+ "invoices": {
+  "INV-001-07": {
+   "customer_id": "C001",
+   "billed": "127.79",
+   "expected": "112.46",
+   "cause": "discount_missed",
+   "clause": "9"
+  },
+  "INV-001-08": {
+   "customer_id": "C001",
+   "billed": "47.69",
+   "expected": "70.00",
+   "cause": "minimum_not_applied",
+   "clause": "11"
+  },
+  "INV-001-09": {
+   "customer_id": "C001",
+   "billed": "47.76",
+   "expected": "70.00",
+   "cause": "minimum_not_applied",
+   "clause": "11"
+  },
+  "INV-002-07": {
+   "customer_id": "C002",
+   "billed": "319.80",
+   "expected": "289.85",
+   "cause": "first_band_rate_for_all",
+   "clause": "7"
+  },
+  "INV-002-08": {
+   "customer_id": "C002",
+   "billed": "289.81",
+   "expected": "289.81",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-002-09": {
+   "customer_id": "C002",
+   "billed": "403.56",
+   "expected": "403.56",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-003-07": {
+   "customer_id": "C003",
+   "billed": "395.22",
+   "expected": "383.13",
+   "cause": "duplicate_usage",
+   "clause": "10"
+  },
+  "INV-003-08": {
+   "customer_id": "C003",
+   "billed": "220.00",
+   "expected": "220.00",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-003-09": {
+   "customer_id": "C003",
+   "billed": "716.20",
+   "expected": "716.20",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-004-07": {
+   "customer_id": "C004",
+   "billed": "1559.46",
+   "expected": "1559.46",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-004-08": {
+   "customer_id": "C004",
+   "billed": "705.00",
+   "expected": "695.50",
+   "cause": "duplicate_usage",
+   "clause": "5"
+  },
+  "INV-004-09": {
+   "customer_id": "C004",
+   "billed": "650.00",
+   "expected": "650.00",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-005-07": {
+   "customer_id": "C005",
+   "billed": "28.65",
+   "expected": "60.00",
+   "cause": "minimum_not_applied",
+   "clause": "7"
+  },
+  "INV-005-08": {
+   "customer_id": "C005",
+   "billed": "63.80",
+   "expected": "60.00",
+   "cause": "discount_missed",
+   "clause": "10"
+  },
+  "INV-005-09": {
+   "customer_id": "C005",
+   "billed": "80.00",
+   "expected": "80.00",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-006-07": {
+   "customer_id": "C006",
+   "billed": "356.07",
+   "expected": "356.07",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-006-08": {
+   "customer_id": "C006",
+   "billed": "270.00",
+   "expected": "270.00",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-006-09": {
+   "customer_id": "C006",
+   "billed": "486.28",
+   "expected": "486.28",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-007-07": {
+   "customer_id": "C007",
+   "billed": "1065.24",
+   "expected": "1065.24",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-007-08": {
+   "customer_id": "C007",
+   "billed": "887.33",
+   "expected": "798.60",
+   "cause": "amendment_ignored",
+   "clause": "A2"
+  },
+  "INV-007-09": {
+   "customer_id": "C007",
+   "billed": "399.08",
+   "expected": "540.00",
+   "cause": "minimum_not_applied",
+   "clause": "7"
+  },
+  "INV-008-07": {
+   "customer_id": "C008",
+   "billed": "320.00",
+   "expected": "320.00",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-008-08": {
+   "customer_id": "C008",
+   "billed": "320.00",
+   "expected": "320.00",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-008-09": {
+   "customer_id": "C008",
+   "billed": "320.00",
+   "expected": "320.00",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-009-07": {
+   "customer_id": "C009",
+   "billed": "251.63",
+   "expected": "239.65",
+   "cause": "duplicate_usage",
+   "clause": "8"
+  },
+  "INV-009-08": {
+   "customer_id": "C009",
+   "billed": "569.77",
+   "expected": "569.77",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-009-09": {
+   "customer_id": "C009",
+   "billed": "310.00",
+   "expected": "310.00",
+   "cause": "none",
+   "clause": null
+  },
+  "INV-010-07": {
+   "customer_id": "C010",
+   "billed": "165.61",
+   "expected": "159.85",
+   "cause": "duplicate_usage",
+   "clause": "3"
+  },
+  "INV-010-08": {
+   "customer_id": "C010",
+   "billed": "319.76",
+   "expected": "289.82",
+   "cause": "first_band_rate_for_all",
+   "clause": "9"
+  },
+  "INV-010-09": {
+   "customer_id": "C010",
+   "billed": "289.87",
+   "expected": "289.87",
+   "cause": "none",
+   "clause": null
+  }
+ }
+}

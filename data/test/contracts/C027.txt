@@ -1,0 +1,36 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Lumen Retail LLC (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in minutes of audio.
+
+2. Termination
+Either party may end this Agreement on 60 days' written notice.
+
+3. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+4. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 36 months. On renewal the Provider may raise rates by up to 3%.
+
+5. Fees
+The Customer shall pay for minutes of audio used in each calendar month at these rates:
+  - first 10,000 minutes of audio: €0.0150 per unit
+  - all further minutes of audio: €0.0120 per unit
+On reaching a higher band, the whole of the month's usage is repriced at that band's rate.
+
+6. Service levels
+The Provider targets 99.5% availability. If it is missed, the Customer may claim a service credit of 5% of that month's charges by separate credit note.
+
+7. Late payment
+Overdue amounts bear interest at 2% per month.
+
+8. Payment
+Invoices are due within 60 days. An early settlement rebate of 2% is credited separately if payment arrives within 7 days; it does not change the invoice.
+
+9. Commitment
+There is no minimum commitment. The Customer pays only for what it uses.
+
+10. Liability
+Each party's total liability is limited to €100,000.

@@ -1,0 +1,37 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Yarrow Retail Inc. (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in minutes of audio.
+
+2. Minimum commitment
+The Provider will invoice the greater of (a) the month's charges net of discount and (b) $680.00.
+
+3. Termination
+Either party may end this Agreement on 90 days' written notice.
+
+4. Late payment
+Overdue amounts bear interest at 1.5% per month.
+
+5. Payment
+Invoices are due within 60 days. An early settlement rebate of 1% is credited separately if payment arrives within 7 days; it does not change the invoice.
+
+6. Fees
+In consideration of the Services, minutes of audio consumed during a calendar month are chargeable thus:
+  Over 75,000: $9.00 per 1,000 minutes of audio
+  Over 25,000 but not over 75,000: $15.00 per 1,000 minutes of audio
+  Not over 25,000: $20.00 per 1,000 minutes of audio
+Each rate applies only to the units that fall inside its band.
+
+7. Service levels
+The Provider targets 99.9% availability. If it is missed, the Customer may claim a service credit of 5% of that month's charges by separate credit note.
+
+8. Liability
+Each party's total liability is limited to $50,000.
+
+9. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+10. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 12 months. On renewal the Provider may raise rates by up to 5%.

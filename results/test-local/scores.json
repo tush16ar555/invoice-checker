@@ -1,0 +1,200 @@
+{
+ "model": "qwen3.5:4b",
+ "data": "data/test",
+ "date": "2026-12-26",
+ "retrieval": {
+  "keyword": {
+   "right_clause_first": {
+    "right": 135,
+    "of": 381,
+    "percent": 35.4
+   },
+   "right_clause_in_top_3": {
+    "right": 252,
+    "of": 381,
+    "percent": 66.1
+   }
+  },
+  "embeddings": {
+   "right_clause_first": {
+    "right": 232,
+    "of": 381,
+    "percent": 60.9
+   },
+   "right_clause_in_top_3": {
+    "right": 354,
+    "of": 381,
+    "percent": 92.9
+   }
+  },
+  "both": {
+   "right_clause_first": {
+    "right": 189,
+    "of": 381,
+    "percent": 49.6
+   },
+   "right_clause_in_top_3": {
+    "right": 310,
+    "of": 381,
+    "percent": 81.4
+   }
+  }
+ },
+ "extraction": {
+  "contracts_fully_right": {
+   "right": 28,
+   "of": 40,
+   "percent": 70.0
+  },
+  "fields_right": {
+   "right": 227,
+   "of": 240,
+   "percent": 94.6
+  },
+  "by_field": {
+   "customer_name": {
+    "right": 40,
+    "of": 40,
+    "percent": 100.0
+   },
+   "currency": {
+    "right": 40,
+    "of": 40,
+    "percent": 100.0
+   },
+   "pricing_model": {
+    "right": 32,
+    "of": 40,
+    "percent": 80.0
+   },
+   "tiers": {
+    "right": 39,
+    "of": 40,
+    "percent": 97.5
+   },
+   "monthly_minimum": {
+    "right": 36,
+    "of": 40,
+    "percent": 90.0
+   },
+   "discount_percent": {
+    "right": 40,
+    "of": 40,
+    "percent": 100.0
+   }
+  },
+  "wrong_contracts": {
+   "C004": [
+    "pricing_model"
+   ],
+   "C008": [
+    "monthly_minimum"
+   ],
+   "C011": [
+    "tiers"
+   ],
+   "C014": [
+    "pricing_model"
+   ],
+   "C016": [
+    "pricing_model",
+    "monthly_minimum"
+   ],
+   "C017": [
+    "pricing_model"
+   ],
+   "C024": [
+    "pricing_model"
+   ],
+   "C026": [
+    "pricing_model"
+   ],
+   "C034": [
+    "pricing_model"
+   ],
+   "C037": [
+    "monthly_minimum"
+   ],
+   "C038": [
+    "pricing_model"
+   ],
+   "C039": [
+    "monthly_minimum"
+   ]
+  },
+  "needed_second_attempt": 0,
+  "flagged_for_review": {
+   "wrong_and_flagged": 5,
+   "right_but_flagged": 5,
+   "wrong_not_flagged": 7
+  }
+ },
+ "invoices": {
+  "errors_found": {
+   "right": 53,
+   "of": 54,
+   "percent": 98.1
+  },
+  "flags_that_were_real": {
+   "right": 53,
+   "of": 61,
+   "percent": 86.9
+  },
+  "expected_total_right": {
+   "right": 106,
+   "of": 120,
+   "percent": 88.3
+  },
+  "cause_right": {
+   "right": 106,
+   "of": 120,
+   "percent": 88.3
+  },
+  "contract_unreadable": 0
+ },
+ "assistant": {
+  "finished": {
+   "right": 61,
+   "of": 64,
+   "percent": 95.3
+  },
+  "amount_and_cause_right": {
+   "right": 56,
+   "of": 64,
+   "percent": 87.5
+  },
+  "right_clause_cited": {
+   "right": 49,
+   "of": 54,
+   "percent": 90.7
+  },
+  "answers_sent_back_by_the_checks": 3,
+  "wrong_clause": {
+   "INV-008-09": {
+    "cited": null,
+    "right": "A2",
+    "cause": "amendment_ignored"
+   },
+   "INV-011-08": {
+    "cited": "7",
+    "right": "A2",
+    "cause": "amendment_ignored"
+   },
+   "INV-034-08": {
+    "cited": null,
+    "right": "5",
+    "cause": "discount_missed"
+   },
+   "INV-038-08": {
+    "cited": null,
+    "right": "4",
+    "cause": "duplicate_usage"
+   },
+   "INV-038-09": {
+    "cited": null,
+    "right": "4",
+    "cause": "duplicate_usage"
+   }
+  }
+ }
+}

@@ -1,0 +1,1340 @@
+{
+ "C001": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "EUR",
+   "customer_name": "Zephyr Learning GmbH",
+   "discount_percent": 5.0,
+   "monthly_minimum": 110.0,
+   "pricing_amendment": {
+    "discount_percent": 10.0,
+    "effective_date": "2026-09-01",
+    "monthly_minimum": null,
+    "tiers": null
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.01,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1,
+     "price": 0.008,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C002": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Indigo Finance GmbH",
+   "discount_percent": 15.0,
+   "monthly_minimum": null,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": null,
+    "tiers": [
+     {
+      "per_units": 1000,
+      "price": 9.0,
+      "up_to": 10000
+     },
+     {
+      "per_units": 1000,
+      "price": 7.0,
+      "up_to": 50000
+     },
+     {
+      "per_units": 1000,
+      "price": 4.2,
+      "up_to": null
+     }
+    ]
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 10.0,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1000,
+     "price": 7.0,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 4.2,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C003": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "EUR",
+   "customer_name": "Willow Logistics Inc.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 150.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 10.0,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1000,
+     "price": 8.0,
+     "up_to": 80000
+    },
+    {
+     "per_units": 1000,
+     "price": 5.6,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C004": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Indigo Studios GmbH",
+   "discount_percent": 10.0,
+   "monthly_minimum": 140.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.01,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0075,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1,
+     "price": 0.006,
+     "up_to": 100000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0036,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C005": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Sable Travel GmbH",
+   "discount_percent": 0.0,
+   "monthly_minimum": 110.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.01,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0075,
+     "up_to": 75000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0045,
+     "up_to": 225000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0036,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C006": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Sable Studios Inc.",
+   "discount_percent": 5.0,
+   "monthly_minimum": null,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 15.0,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1000,
+     "price": 12.0,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 8.4,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C007": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Yarrow Retail Pvt. Ltd.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 280.0,
+   "pricing_amendment": {
+    "discount_percent": 5.0,
+    "effective_date": "2026-09-01",
+    "monthly_minimum": null,
+    "tiers": null
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.015,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0105,
+     "up_to": 100000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0063,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C008": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Sable Learning LLC",
+   "discount_percent": 10.0,
+   "monthly_minimum": 1350.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 20.0,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 16.0,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C009": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Harbour Retail GmbH",
+   "discount_percent": 7.5,
+   "monthly_minimum": 80.0,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-09-01",
+    "monthly_minimum": null,
+    "tiers": [
+     {
+      "per_units": 1000,
+      "price": 8.5,
+      "up_to": 10000
+     },
+     {
+      "per_units": 1000,
+      "price": 6.8,
+      "up_to": null
+     }
+    ]
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 10.0,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1000,
+     "price": 8.0,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C010": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Cobalt Retail Inc.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 810.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 12.0,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 9.6,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C011": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Juniper Energy Inc.",
+   "discount_percent": 12.0,
+   "monthly_minimum": null,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": null,
+    "tiers": [
+     {
+      "per_units": 1000,
+      "price": 9.0,
+      "up_to": 20000
+     },
+     {
+      "per_units": 1000,
+      "price": 7.5,
+      "up_to": null
+     }
+    ]
+   },
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 7.5,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1000,
+     "price": 7.5,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C012": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Umber Learning LLC",
+   "discount_percent": 0.0,
+   "monthly_minimum": 140.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 10.0,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1000,
+     "price": 7.5,
+     "up_to": 30000
+    },
+    {
+     "per_units": 1000,
+     "price": 6.0,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C013": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "USD",
+   "customer_name": "Orchid Analytics Inc.",
+   "discount_percent": 15.0,
+   "monthly_minimum": 380.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.02,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1,
+     "price": 0.012,
+     "up_to": 125000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0096,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C014": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Harbour Health Inc.",
+   "discount_percent": 15.0,
+   "monthly_minimum": 70.0,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": null,
+    "tiers": [
+     {
+      "per_units": 1000,
+      "price": 6.8,
+      "up_to": 20000
+     },
+     {
+      "per_units": 1000,
+      "price": 5.44,
+      "up_to": null
+     }
+    ]
+   },
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 8.0,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1000,
+     "price": 6.4,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C015": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Granite Foods Ltd",
+   "discount_percent": 15.0,
+   "monthly_minimum": 120.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.008,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0064,
+     "up_to": 40000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0038,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C016": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Lumen Retail Inc.",
+   "discount_percent": 5.0,
+   "monthly_minimum": 270.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.012,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1,
+     "price": 0.009,
+     "up_to": 100000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0072,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C017": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "USD",
+   "customer_name": "Yarrow Retail Inc.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 680.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 20.0,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1000,
+     "price": 15.0,
+     "up_to": 75000
+    },
+    {
+     "per_units": 1000,
+     "price": 9.0,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C018": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Harbour Travel LLC",
+   "discount_percent": 0.0,
+   "monthly_minimum": 680.0,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": 950.0,
+    "tiers": null
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 20.0,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1000,
+     "price": 16.0,
+     "up_to": 75000
+    },
+    {
+     "per_units": 1000,
+     "price": 12.8,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C019": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Delta Finance Inc.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 810.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.012,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0096,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C020": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Pioneer Energy GmbH",
+   "discount_percent": 7.5,
+   "monthly_minimum": 110.0,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": null,
+    "tiers": [
+     {
+      "per_units": 1,
+      "price": 0.0108,
+      "up_to": 20000
+     },
+     {
+      "per_units": 1,
+      "price": 0.009,
+      "up_to": null
+     }
+    ]
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.012,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1,
+     "price": 0.009,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C021": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "USD",
+   "customer_name": "Umber Studios GmbH",
+   "discount_percent": 15.0,
+   "monthly_minimum": 90.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 20.0,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1000,
+     "price": 14.0,
+     "up_to": 30000
+    },
+    {
+     "per_units": 1000,
+     "price": 11.2,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C022": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Yarrow Retail LLC",
+   "discount_percent": 0.0,
+   "monthly_minimum": 90.0,
+   "pricing_amendment": {
+    "discount_percent": 5.0,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": null,
+    "tiers": null
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.02,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1,
+     "price": 0.016,
+     "up_to": 30000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0112,
+     "up_to": 90000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0067,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C023": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Maple Mobility GmbH",
+   "discount_percent": 0.0,
+   "monthly_minimum": 170.0,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": null,
+    "tiers": [
+     {
+      "per_units": 1000,
+      "price": 12.75,
+      "up_to": 25000
+     },
+     {
+      "per_units": 1000,
+      "price": 8.92,
+      "up_to": 100000
+     },
+     {
+      "per_units": 1000,
+      "price": 5.35,
+      "up_to": null
+     }
+    ]
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 15.0,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1000,
+     "price": 10.5,
+     "up_to": 100000
+    },
+    {
+     "per_units": 1000,
+     "price": 6.3,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C024": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Willow Energy Pvt. Ltd.",
+   "discount_percent": 7.5,
+   "monthly_minimum": 110.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.012,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0084,
+     "up_to": 80000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0067,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C025": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Indigo Logistics Inc.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 1010.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.015,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0105,
+     "up_to": 200000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0063,
+     "up_to": 600000
+    },
+    {
+     "per_units": 1,
+     "price": 0.005,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C026": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Vertex Travel Inc.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 110.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 24.0,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1000,
+     "price": 14.4,
+     "up_to": 40000
+    },
+    {
+     "per_units": 1000,
+     "price": 8.6,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C027": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "EUR",
+   "customer_name": "Lumen Retail LLC",
+   "discount_percent": 0.0,
+   "monthly_minimum": null,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.015,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1,
+     "price": 0.012,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C028": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "USD",
+   "customer_name": "Pioneer Energy Ltd",
+   "discount_percent": 0.0,
+   "monthly_minimum": 270.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 24.0,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1000,
+     "price": 14.4,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 10.1,
+     "up_to": 150000
+    },
+    {
+     "per_units": 1000,
+     "price": 8.1,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C029": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Zephyr Logistics LLC",
+   "discount_percent": 0.0,
+   "monthly_minimum": 70.0,
+   "pricing_amendment": {
+    "discount_percent": 5.0,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": null,
+    "tiers": null
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 15.0,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1000,
+     "price": 9.0,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1000,
+     "price": 7.2,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C030": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Harbour Analytics Inc.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 40.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 8.0,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1000,
+     "price": 6.0,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 4.5,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C031": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "USD",
+   "customer_name": "Yarrow Finance Pvt. Ltd.",
+   "discount_percent": 0.0,
+   "monthly_minimum": null,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-09-01",
+    "monthly_minimum": null,
+    "tiers": [
+     {
+      "per_units": 1,
+      "price": 0.017,
+      "up_to": 25000
+     },
+     {
+      "per_units": 1,
+      "price": 0.0127,
+      "up_to": 125000
+     },
+     {
+      "per_units": 1,
+      "price": 0.0089,
+      "up_to": null
+     }
+    ]
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.02,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1,
+     "price": 0.015,
+     "up_to": 125000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0105,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C032": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "EUR",
+   "customer_name": "Beacon Health Ltd",
+   "discount_percent": 0.0,
+   "monthly_minimum": 90.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 10.0,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1000,
+     "price": 7.0,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C033": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Delta Finance Ltd",
+   "discount_percent": 12.0,
+   "monthly_minimum": null,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.02,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1,
+     "price": 0.015,
+     "up_to": 100000
+    },
+    {
+     "per_units": 1,
+     "price": 0.009,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C034": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Fern Retail Ltd",
+   "discount_percent": 15.0,
+   "monthly_minimum": 540.0,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-09-01",
+    "monthly_minimum": null,
+    "tiers": [
+     {
+      "per_units": 1000,
+      "price": 20.4,
+      "up_to": 50000
+     },
+     {
+      "per_units": 1000,
+      "price": 14.28,
+      "up_to": 250000
+     },
+     {
+      "per_units": 1000,
+      "price": 10.71,
+      "up_to": null
+     }
+    ]
+   },
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 24.0,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 16.8,
+     "up_to": 250000
+    },
+    {
+     "per_units": 1000,
+     "price": 12.6,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C035": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "USD",
+   "customer_name": "Delta Travel GmbH",
+   "discount_percent": 0.0,
+   "monthly_minimum": 360.0,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.024,
+     "up_to": 20000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0144,
+     "up_to": 80000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0115,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C036": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "EUR",
+   "customer_name": "Quartz Retail Ltd",
+   "discount_percent": 5.0,
+   "monthly_minimum": null,
+   "pricing_amendment": null,
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.008,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1,
+     "price": 0.006,
+     "up_to": 150000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0045,
+     "up_to": 450000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0031,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C037": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Harbour Learning Ltd",
+   "discount_percent": 0.0,
+   "monthly_minimum": 540.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 24.0,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 14.4,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C038": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "INR",
+   "customer_name": "Riverton Studios Inc.",
+   "discount_percent": 0.0,
+   "monthly_minimum": 400.0,
+   "pricing_amendment": {
+    "discount_percent": null,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": 560.0,
+    "tiers": null
+   },
+   "pricing_model": "volume",
+   "tiers": [
+    {
+     "per_units": 1,
+     "price": 0.012,
+     "up_to": 25000
+    },
+    {
+     "per_units": 1,
+     "price": 0.0084,
+     "up_to": 75000
+    },
+    {
+     "per_units": 1,
+     "price": 0.005,
+     "up_to": 300000
+    },
+    {
+     "per_units": 1,
+     "price": 0.004,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C039": {
+  "attempts": 1,
+  "review_reasons": [
+   "The contract has an amendment, but no pricing change was read from it"
+  ],
+  "terms": {
+   "currency": "GBP",
+   "customer_name": "Juniper Foods GmbH",
+   "discount_percent": 12.0,
+   "monthly_minimum": 560.0,
+   "pricing_amendment": null,
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 15.0,
+     "up_to": 50000
+    },
+    {
+     "per_units": 1000,
+     "price": 10.5,
+     "up_to": 100000
+    },
+    {
+     "per_units": 1000,
+     "price": 8.4,
+     "up_to": null
+    }
+   ]
+  }
+ },
+ "C040": {
+  "attempts": 1,
+  "review_reasons": [],
+  "terms": {
+   "currency": "USD",
+   "customer_name": "Orchid Learning Ltd",
+   "discount_percent": 12.0,
+   "monthly_minimum": 140.0,
+   "pricing_amendment": {
+    "discount_percent": 17.0,
+    "effective_date": "2026-08-01",
+    "monthly_minimum": null,
+    "tiers": null
+   },
+   "pricing_model": "graduated",
+   "tiers": [
+    {
+     "per_units": 1000,
+     "price": 10.0,
+     "up_to": 10000
+    },
+    {
+     "per_units": 1000,
+     "price": 6.0,
+     "up_to": null
+    }
+   ]
+  }
+ }
+}

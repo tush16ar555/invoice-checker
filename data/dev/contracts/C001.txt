@@ -1,0 +1,59 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Quartz Analytics Ltd (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in verification checks.
+
+2. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 24 months. On renewal the Provider may raise rates by up to 8%.
+
+3. Liability
+Each party's total liability is limited to $250,000.
+
+4. Service levels
+The Provider targets 99.5% availability. If it is missed, the Customer may claim a service credit of 5% of that month's charges by separate credit note.
+
+5. Late payment
+Overdue amounts bear interest at 1.5% per month.
+
+6. Payment
+Invoices are due within 15 days. An early settlement rebate of 1% is credited separately if payment arrives within 7 days; it does not change the invoice.
+
+7. Fees
+The Customer shall pay for verification checks used in each calendar month at these rates:
+  | From | To | Rate |
+  |---|---|---|
+  | 1 | 20,000 | $0.0080 per unit |
+  | 20,001 | 100,000 | $0.0048 per unit |
+  | 100,001 | no limit | $0.0036 per unit |
+Bands are cumulative: moving into a higher band does not change the price of units already counted in a lower one.
+
+8. Termination
+Either party may end this Agreement on 90 days' written notice.
+
+9. Discount
+A discount of 12% is taken off all usage charges.
+
+10. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+11. Minimum commitment
+If the charges for a calendar month, after any discount, come to less than $70.00, the Customer shall pay $70.00 for that month.
+
+AMENDMENT NO. 1
+
+A1. Effective date
+This Amendment takes effect on 1 August 2026. Usage before that date is charged on the original terms.
+
+A2. Revised rates
+The rates in clause 7 are replaced by:
+  | From | To | Rate |
+  |---|---|---|
+  | 1 | 20,000 | $0.0068 per unit |
+  | 20,001 | 100,000 | $0.0041 per unit |
+  | 100,001 | no limit | $0.0031 per unit |
+The method of applying the bands does not change.
+
+A3. Other terms
+All other terms of the Agreement stay in force.

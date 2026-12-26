@@ -1,0 +1,54 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Harbour Health Inc. (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in API calls.
+
+2. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 12 months. On renewal the Provider may raise rates by up to 8%.
+
+3. Fees
+In consideration of the Services, API calls consumed during a calendar month are chargeable thus:
+  | From | To | Rate |
+  |---|---|---|
+  | 1 | 20,000 | ₹8.00 per 1,000 API calls |
+  | 20,001 | no limit | ₹6.40 per 1,000 API calls |
+For the avoidance of doubt, a lower rate is never applied retroactively to units charged in an earlier band.
+
+4. Discount
+The Customer receives 15% off its usage charges each month.
+
+5. Late payment
+Overdue amounts bear interest at 1.5% per month.
+
+6. Termination
+Either party may end this Agreement on 60 days' written notice.
+
+7. Service levels
+The Provider targets 99.9% availability. If it is missed, the Customer may claim a service credit of 10% of that month's charges by separate credit note.
+
+8. Liability
+Each party's total liability is limited to ₹50,000.
+
+9. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+10. Payment
+Invoices are due within 30 days. An early settlement rebate of 2% is credited separately if payment arrives within 7 days; it does not change the invoice.
+
+11. Minimum commitment
+In no month shall the amount invoiced, net of discount, fall below ₹70.00.
+
+AMENDMENT NO. 1
+
+A1. Effective date
+This Amendment takes effect on 1 August 2026. Usage before that date is charged on the original terms.
+
+A2. Revised rates
+The rates in clause 3 are replaced by:
+  ₹6.80 per 1,000 API calls up to and including 20,000 API calls; ₹5.44 per 1,000 API calls beyond 20,000.
+The method of applying the bands does not change.
+
+A3. Other terms
+All other terms of the Agreement stay in force.

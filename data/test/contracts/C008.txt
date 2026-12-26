@@ -1,0 +1,52 @@
+MASTER SERVICES AGREEMENT
+
+Between Northwind Metering Ltd (the Provider) and Sable Learning LLC (the Customer).
+
+1. Services
+The Provider gives the Customer access to its hosted platform. Usage is measured in minutes of audio.
+
+2. Metering
+Usage is taken from the Provider's event records. Each event carries a unique identifier and is charged once, even if it is recorded more than once.
+
+3. Service levels
+The Provider targets 99.9% availability. If it is missed, the Customer may claim a service credit of 10% of that month's charges by separate credit note.
+
+4. Term and renewal
+This Agreement starts on 1 July 2026 and runs for 12 months. On renewal the Provider may raise rates by up to 5%.
+
+5. Minimum commitment
+The Provider will invoice the greater of (a) the month's charges net of discount and (b) ₹1,350.00.
+
+6. Late payment
+Overdue amounts bear interest at 2% per month.
+
+7. Discount
+The Customer receives 10% off its usage charges each month.
+
+8. Fees
+The Customer shall pay for minutes of audio used in each calendar month at these rates:
+  | From | To | Rate |
+  |---|---|---|
+  | 1 | 50,000 | ₹20.00 per 1,000 minutes of audio |
+  | 50,001 | no limit | ₹16.00 per 1,000 minutes of audio |
+Rates are not blended: one rate, set by the month's total volume, is applied from the first unit.
+
+9. Liability
+Each party's total liability is limited to ₹50,000.
+
+10. Termination
+Either party may end this Agreement on 30 days' written notice.
+
+11. Payment
+Invoices are due within 60 days. 
+
+AMENDMENT NO. 1
+
+A1. Effective date
+This Amendment takes effect on 1 September 2026. Usage before that date is charged on the original terms.
+
+A2. Minimum commitment
+In no month shall the amount invoiced, net of discount, fall below ₹1,890.00. This replaces any earlier minimum.
+
+A3. Other terms
+All other terms of the Agreement stay in force.
